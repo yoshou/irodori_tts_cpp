@@ -68,3 +68,10 @@ LD_LIBRARY_PATH=/opt/rocm-7.2.2/lib:/opt/rocm-7.2.2/lib/migraphx/lib:$LD_LIBRARY
 The context graph file is named `rfdit_context_fp32_30s.*` because that is how
 the export was produced. It is bucket-independent and is used for every output
 duration.
+
+## License
+
+This C++ runtime is licensed under the MIT License. The model artifacts are
+distributed separately at `yoshou/irodori_tts_cpp_artifacts`; see that
+repository's `LICENSE` and `NOTICE` files for upstream model and tokenizer
+attribution.
