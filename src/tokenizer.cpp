@@ -37,10 +37,6 @@ std::string byte_token_name(unsigned int byte) {
   return s;
 }
 
-bool starts_with(std::string const &s, std::string const &prefix) {
-  return s.size() >= prefix.size() && s.compare(0, prefix.size(), prefix) == 0;
-}
-
 } // namespace
 
 Tokenizer Tokenizer::from_file(std::filesystem::path const &path, bool add_bos) {

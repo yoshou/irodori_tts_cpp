@@ -81,7 +81,7 @@ Tensor torch_rocm_randn(std::vector<size_t> shape, uint64_t seed, uint64_t philo
     check_hip(hipDeviceSynchronize(), "torch_randn_kernel sync");
     check_hip(hipMemcpy(out.bytes.data(), device, numel * sizeof(float), hipMemcpyDeviceToHost), "hipMemcpy");
   } catch (...) {
-    hipFree(device);
+    (void)hipFree(device);
     throw;
   }
   check_hip(hipFree(device), "hipFree");

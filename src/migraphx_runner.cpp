@@ -25,7 +25,9 @@ struct DeviceBuffer {
   DeviceBuffer(DeviceBuffer const &) = delete;
   DeviceBuffer &operator=(DeviceBuffer const &) = delete;
   ~DeviceBuffer() {
-    if (ptr != nullptr) hipFree(ptr);
+    if (ptr != nullptr) {
+      (void)hipFree(ptr);
+    }
   }
 };
 

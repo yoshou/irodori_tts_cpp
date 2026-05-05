@@ -11,7 +11,6 @@ fi
 
 mkdir -p "${local_dir}"
 huggingface-cli download "${repo_id}" \
-  --local-dir "${local_dir}" \
-  --local-dir-use-symlinks False
+  --local-dir "${local_dir}"
 
 echo "Artifacts downloaded to ${local_dir}"
