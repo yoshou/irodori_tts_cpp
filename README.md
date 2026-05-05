@@ -16,8 +16,7 @@ cmake --build build -j
 ## Artifacts
 
 ```bash
-huggingface-cli download yoshou/irodori_tts_cpp_artifacts \
-  --local-dir artifacts/irodori-500m-v2-voicedesign-test
+./scripts/download_artifacts.sh
 ```
 
 ## Artifact Check
